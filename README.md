@@ -72,6 +72,11 @@ k lepšímu product. The mistakes are Jenda's own (and the AI's that helped to w
 The idea was inspired by [life-simulation](https://github.com/dominikvytisk/life-simulation): do
 not script interesting behaviour, build an environment rich enough for it to appear.
 
+## Support
+
+If you enjoy Material Flux, you can support the work on it here:
+**[Support me on Ko-fi](https://ko-fi.com/W3Q32DAINN)**
+
 ## Licence
 
 You may use, change and share this work if you credit it.

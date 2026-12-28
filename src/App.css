@@ -161,6 +161,7 @@ button:disabled { opacity: 0.45; cursor: default; }
 .credit strong { color: var(--fg); }
 .credit a { color: #58a6ff; text-decoration: none; }
 .credit a:hover { text-decoration: underline; }
+.credit a.kofi { display: inline-block; padding: 4px 12px; border-radius: 6px; background: #8b6ce8; color: #0d1117; font-weight: 600; }
 
 .map-wrap {
   position: relative;

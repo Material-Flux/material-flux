@@ -535,6 +535,10 @@ export default function App() {
             This simulation is his private playground, not a Změna k lepšímu product — the starting world
             is calibrated to real data, the dynamics are a model, and the mistakes are his own (and his AI&apos;s).
           </p>
+          <p>
+            If you enjoy Material Flux, you can support the work on it here:{' '}
+            <a className="kofi" href="https://ko-fi.com/W3Q32DAINN" target="_blank" rel="noreferrer">Support me on Ko-fi</a>
+          </p>
         </div>
       </footer>
 
