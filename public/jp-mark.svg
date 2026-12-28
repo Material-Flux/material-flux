@@ -1,0 +1,18 @@
+<svg viewBox="0 0 280 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Jenda Perla">
+  <defs>
+    <linearGradient id="jpLensNeg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B6CE8"/>
+      <stop offset="100%" stop-color="#00D68F"/>
+    </linearGradient>
+    <clipPath id="jpLensClipNeg">
+      <circle cx="135" cy="100" r="80"/>
+    </clipPath>
+  </defs>
+  <circle cx="135" cy="100" r="80" fill="none" stroke="#8B6CE8" stroke-width="2.5" vector-effect="non-scaling-stroke" opacity=".9"/>
+  <circle cx="145" cy="100" r="80" fill="none" stroke="#1D9E75" stroke-width="2.5" vector-effect="non-scaling-stroke" opacity=".95"/>
+  <g clip-path="url(#jpLensClipNeg)">
+    <circle cx="145" cy="100" r="80" fill="url(#jpLensNeg)"/>
+  </g>
+  <text x="140" y="118" text-anchor="middle" font-family="Unbounded, sans-serif"
+        font-weight="700" font-size="58" fill="#fff" letter-spacing="-2">JP</text>
+</svg>
